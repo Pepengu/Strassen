@@ -1,0 +1,35 @@
+\documentclass[a4paper]{article}
+\usepackage[a4paper, top=20mm, bottom=20mm, left=30mm, right=15mm]{geometry}
+\usepackage[14pt]{extsizes}
+\usepackage{indentfirst}
+\usepackage{listings}
+\usepackage[T2A]{fontenc}% Внутренняя T2A кодировка TeX
+\usepackage[utf8]{inputenc}% кодировка файла
+\usepackage[russian]{babel}% поддержка переносов в русском языке
+\usepackage{amsthm, amsmath, amssymb} % Mathematical typesetting
+\usepackage{float} % Improved interface for floating objects
+\usepackage{graphicx, multicol} % Enhanced support for graphics
+\usepackage{xcolor} % Driver-independent color extensions
+\usepackage{mdframed}
+\usepackage{pgfplots}
+\pgfplotsset{width=13cm,compat=1.9}
+\usepgfplotslibrary{external}
+\tikzexternalize
+
+\begin{document}
+
+\input{src/heading}
+
+\pagestyle{empty}
+\tableofcontents
+\newpage
+
+\input{src/description}
+\input{src/code}
+\input{src/specs}
+\input{src/end}
+\input{src/lit}
+
+\newpage
+\end{document}
+
